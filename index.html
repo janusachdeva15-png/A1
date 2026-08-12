@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GAMER BHAI SURESHOT</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2923608661332791');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2923608661332791&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    padding:0;
+    background:#ffffff;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+.page{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding:70px 15px;
+}
+
+.card{
+    width:100%;
+    max-width:620px;
+    background:#ffffff;
+    border-radius:32px;
+    padding:45px 30px 42px;
+    text-align:center;
+    box-shadow:0 15px 45px rgba(0,0,0,.14);
+}
+
+.profile{
+    width:250px;
+    height:250px;
+    object-fit:cover;
+    border-radius:50%;
+    border:7px solid #ff0750;
+    box-shadow:0 0 30px rgba(255,7,80,.45);
+    display:block;
+    margin:0 auto 32px;
+}
+
+.title{
+    font-size:43px;
+    line-height:1.1;
+    font-weight:900;
+    color:#111;
+    margin-bottom:38px;
+}
+
+.telegram{
+    display:block;
+    width:100%;
+    padding:22px 10px;
+    border-radius:55px;
+    background:linear-gradient(
+        100deg,
+        #ff0050,
+        #f00078,
+        #9b28c9,
+        #087ddd
+    );
+    color:#fff;
+    text-decoration:none;
+    font-size:25px;
+    font-weight:900;
+    box-shadow:0 12px 28px rgba(255,0,90,.25);
+}
+
+.timer{
+    margin-top:35px;
+    font-size:45px;
+    font-weight:900;
+    letter-spacing:3px;
+    color:#f00550;
+}
+
+.labels{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+    padding:0 2px;
+    color:#e900d8;
+    font-size:15px;
+    font-weight:900;
+}
+
+.footer{
+    margin-top:55px;
+    font-size:21px;
+    font-weight:700;
+    color:#333;
+}
+
+.footer span{
+    color:#ff0750;
+    font-weight:900;
+}
+
+@media(max-width:600px){
+
+    .page{
+        padding:70px 15px;
+    }
+
+    .card{
+        padding:40px 22px 38px;
+    }
+
+    .profile{
+        width:230px;
+        height:230px;
+    }
+
+    .title{
+        font-size:38px;
+    }
+
+    .telegram{
+        font-size:22px;
+        padding:20px 8px;
+    }
+
+    .timer{
+        font-size:37px;
+        letter-spacing:2px;
+    }
+
+    .labels{
+        font-size:12px;
+    }
+
+    .footer{
+        font-size:19px;
+    }
+}
+</style>
+
+</head>
+
+
+<body>
+
+<div class="page">
+
+<div class="card">
+
+    <!-- PROFILE IMAGE -->
+    <img
+        src="https://cdn.phototourl.com/free/2026-08-12-5e56495a-8ae9-4921-818c-c8786290944b.jpg"
+        class="profile"
+        alt="GAMER BHAI"
+    >
+
+    <!-- TITLE -->
+    <div class="title">
+        GAMER SURESHOT
+        <div style="
+            font-size:20px;
+            margin-top:10px;
+            color:#ff0750;
+            font-weight:800;
+        ">
+            GAMER SURESHOT
+        </div>
+    </div>
+
+    <!-- TELEGRAM BUTTON -->
+    <a
+        href="https://t.me/+gR9wVdyhCjE5Y2I1"
+        class="telegram"
+    >
+        ✈️ Join Free Telegram
+    </a>
+
+    <!-- COUNTDOWN -->
+    <div id="countdown" class="timer">
+        00 : 00 : 00 : 30
+    </div>
+
+    <!-- LABELS -->
+    <div class="labels">
+        <span>DAYS</span>
+        <span>HOURS</span>
+        <span>MINUTES</span>
+        <span>SECONDS</span>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        Ads managed by
+        <span>ROMAN BOSS</span>
+    </div>
+
+</div>
+
+</div>
+
+
+<script>
+(function(){
+
+    let seconds = 30;
+
+    const countdown =
+        document.getElementById("countdown");
